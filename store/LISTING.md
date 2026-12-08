@@ -17,8 +17,14 @@ Features:
 • Turn it off for individual sites from the toolbar popup
 • No data collection: settings are stored in Chrome sync storage and nothing is sent anywhere
 
+Open source: https://github.com/arielhernandezmusa/pwa-theme-titlebar
+
 Category: Accessibility   (alternative: Tools)
 Language: English
+
+Additional fields (bottom of the Store listing tab):
+Homepage URL: https://github.com/arielhernandezmusa/pwa-theme-titlebar
+Support URL: https://github.com/arielhernandezmusa/pwa-theme-titlebar/issues
 
 Store icon (128x128): /home/ariel/Work/pwa-theme-titlebar/icons/128.png
 Screenshot (1280x800): /home/ariel/Work/pwa-theme-titlebar/store/screenshot-1280x800.png
