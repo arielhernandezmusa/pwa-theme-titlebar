@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>PWA Title Bar Theme</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 14px system-ui, sans-serif; margin: 0; padding: 16px; min-width: 300px; }
+    h1 { font-size: 15px; margin: 0 0 12px; }
+    label { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 10px 0; }
+    fieldset { border: 1px solid #8884; border-radius: 6px; margin: 12px 0; padding: 4px 12px; }
+    legend { padding: 0 4px; opacity: .8; }
+    input[type=color] { width: 48px; height: 28px; padding: 0; border: none; background: none; }
+    .hint { font-size: 12px; opacity: .7; margin: 4px 0 0; }
+    button { width: 100%; padding: 6px; margin-top: 8px; }
+    #site { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>PWA Title Bar Theme</h1>
+
+  <label>Enabled <input type="checkbox" id="enabled"></label>
+  <label>Only in installed app windows <input type="checkbox" id="pwaOnly"></label>
+
+  <fieldset>
+    <legend>Color source</legend>
+    <label><span>Fixed colors</span><input type="radio" name="mode" value="fixed"></label>
+    <label><span>Match page background</span><input type="radio" name="mode" value="page"></label>
+    <p class="hint">Page background falls back to the fixed colors when it can't be read.</p>
+  </fieldset>
+
+  <fieldset>
+    <legend>Fixed colors</legend>
+    <label>Light theme <input type="color" id="lightColor"></label>
+    <label>Dark theme <input type="color" id="darkColor"></label>
+  </fieldset>
+
+  <div id="siteBox" hidden>
+    <button id="toggleSite"></button>
+  </div>
+
+  <script src="defaults.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
